@@ -44,6 +44,14 @@
 <td align="center" valign="top" width="33%"><img src="img/p-topes.webp" width="230" alt="Topes por categoría"><br><b>Topes por categoría</b><br>Cuánto te queda en comida, súper o lo que tú escojas.</td>
 </tr></table>
 
+### Para tus tarjetas
+
+<table><tr>
+<td align="center" valign="top" width="33%"><img src="img/p-tarjetas.webp" width="230" alt="Mis tarjetas"><br><b>Mis tarjetas</b><br>Cuánto llevas en cada una y cuándo toca pagarla. Sólo guarda los últimos cuatro números.</td>
+<td align="center" valign="top" width="33%"><img src="img/p-pagar.webp" width="230" alt="Pagar con el celular"><br><b>Pagar con el celular</b><br>Te dice si tu teléfono está listo. El pago lo hace Google Wallet, no Alska.</td>
+<td align="center" valign="top" width="33%"><img src="img/p-transporte.webp" width="230" alt="Tarjeta de transporte"><br><b>Tarjeta de transporte</b><br>Anota tu saldo y te dice para cuántos viajes alcanza.</td>
+</tr></table>
+
 ### Para entender tu mes
 
 <table><tr>
@@ -60,8 +68,9 @@
 
 ### También trae
 
-- Lectura de los avisos del banco: cuando llega un cobro, te pregunta si lo registra. **Está en prueba:** si no detecta el tuyo, avísanos.
-- Recordatorio antes de cada pago.
+- Lectura de los avisos del banco y de Google Wallet: cuando llega un cobro, lo anota y te deja deshacerlo. Si prefieres, te pregunta antes. **Está en prueba:** si no detecta el tuyo, avísanos.
+- Recordatorio antes de cada pago, y del corte y la fecha límite de tus tarjetas de crédito.
+- Atajo para cancelar una suscripción en la página de cada servicio.
 - Compras a meses y gastos en dólares.
 - Widget para anotar rápido desde la pantalla de inicio.
 - Bloqueo con huella o PIN.
@@ -85,6 +94,8 @@ Android protege los avisos en las apps que no vienen de la tienda, así que hay 
 
 1. En los ajustes del teléfono: **Aplicaciones**, **Alska**, los tres puntos de arriba, **Permitir ajustes restringidos**.
 2. En Alska: **Ajustes**, **Permitir leer notificaciones**.
+3. Ahí mismo, en **Mis bancos y Google Wallet**, marca las apps que te avisan de tus compras.
+4. Si tu teléfono es Xiaomi, Redmi o POCO, toca también **Permitir inicio automático**. Sin eso, el teléfono puede cerrar Alska y no anotaría.
 
 Los nombres cambian un poco según la marca del teléfono. Si no quieres darle ese permiso, la app funciona igual y tú anotas tus gastos.
 
