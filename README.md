@@ -106,7 +106,7 @@ Los nombres cambian un poco según la marca del teléfono. Si no quieres darle e
 
 <br>
 
-Descarga la versión nueva e instálala encima. No borres la anterior, porque se irían tus datos con ella. Las versiones están en [Releases](https://github.com/meyern01/alska/releases).
+Descarga la versión nueva e instálala encima. No borres la anterior, porque se irían tus datos con ella. Qué cambió en cada una está en [la página de Alska](https://getkodiak.dev/proyectos/alska#versiones) y en [Releases](https://github.com/meyern01/alska/releases).
 
 </details>
 
@@ -114,7 +114,7 @@ Descarga la versión nueva e instálala encima. No borres la anterior, porque se
 
 - **Lo que anotas se queda en tu teléfono.** No hay cuenta ni servidor.
 - **La app no pide permiso de internet**, así que no puede mandar tus datos a ningún lado.
-- La ubicación es opcional y sirve para recordar dónde fue cada gasto.
+- La ubicación es opcional y sirve para recordar dónde fue cada gasto. Si la enciendes, Android busca el nombre de la calle.
 - Si borras la app se borra todo. Haz una copia de seguridad antes de cambiar de teléfono.
 
 Las cantidades de estas imágenes son de ejemplo.
