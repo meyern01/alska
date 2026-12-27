@@ -44,6 +44,14 @@
 <td align="center" valign="top" width="33%"><img src="img/p-topes.webp" width="230" alt="Topes por categoría"><br><b>Topes por categoría</b><br>Cuánto te queda en comida, súper o lo que tú escojas.</td>
 </tr></table>
 
+### Para tus transferencias
+
+<table><tr>
+<td align="center" valign="top" width="33%"><img src="img/p-transferencias.webp" width="230" alt="A quién y a qué hora"><br><b>A quién y a qué hora</b><br>Dice a quién le mandaste o de quién recibiste. Lo que te mandas a ti no cuenta.</td>
+<td align="center" valign="top" width="33%"><img src="img/p-detalle.webp" width="230" alt="El detalle de cada cobro"><br><b>El detalle de cada cobro</b><br>Día, hora, qué banco avisó y, si quieres, dónde fue.</td>
+<td align="center" valign="top" width="33%"><img src="img/p-me-deben.webp" width="230" alt="Me deben"><br><b>Me deben</b><br>Anota quién te debe. Cuando te transfiere, se salda solo y tu gasto baja.</td>
+</tr></table>
+
 ### Para tus tarjetas
 
 <table><tr>
